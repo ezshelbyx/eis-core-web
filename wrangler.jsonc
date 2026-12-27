@@ -1,0 +1,9 @@
+{
+  "name": "eis-core-web",
+  "compatibility_date": "2024-01-01",
+  "assets": {
+    "directory": "./website",
+    "not_found_handling": "rewrite-to-index",
+    "index": "index.html"
+  }
+}
